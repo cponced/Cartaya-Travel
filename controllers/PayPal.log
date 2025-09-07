@@ -1,0 +1,144 @@
+[09-06-2024 21:37:55] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[09-06-2024 21:37:56] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[09-06-2024 21:37:56] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZTAI7A9F475161AR506370P
+[09-06-2024 21:37:57] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[09-06-2024 21:37:57] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZTAI7A9F475161AR506370P/execute
+[09-06-2024 21:37:58] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[09-06-2024 21:47:31] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[09-06-2024 21:47:32] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[09-06-2024 21:47:32] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZTAM6Y84F02427LG5678227
+[09-06-2024 21:47:33] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[09-06-2024 21:47:33] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZTAM6Y84F02427LG5678227/execute
+[09-06-2024 21:47:34] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[09-06-2024 21:55:19] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[09-06-2024 21:55:20] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[09-06-2024 21:55:20] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZTARIA57750855SR277915S
+[09-06-2024 21:55:20] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[09-06-2024 21:55:20] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZTARIA57750855SR277915S/execute
+[09-06-2024 21:55:22] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:25] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 17:36:26] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:26] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG47A8WH50347BM5806809
+[11-06-2024 17:36:26] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 17:36:27] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:27] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG47A8WH50347BM5806809/execute
+[11-06-2024 17:36:27] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:27] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG47A8WH50347BM5806809
+[11-06-2024 17:36:28] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:28] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG47A8WH50347BM5806809/execute
+[11-06-2024 17:36:28] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:29] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:54] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 17:36:55] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:55] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG47A8WH50347BM5806809
+[11-06-2024 17:36:56] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:36:56] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG47A8WH50347BM5806809/execute
+[11-06-2024 17:36:57] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:37:53] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 17:37:54] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:37:54] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG47A8WH50347BM5806809
+[11-06-2024 17:37:55] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:37:55] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG47A8WH50347BM5806809/execute
+[11-06-2024 17:37:56] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:39:03] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 17:39:04] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:39:04] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG7AQ33T882597A053051B
+[11-06-2024 17:39:05] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:39:05] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUG7AQ33T882597A053051B/execute
+[11-06-2024 17:39:06] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:41:14] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 17:41:15] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:41:15] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHAFQ9K727780R7988005L
+[11-06-2024 17:41:16] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:41:16] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHAFQ9K727780R7988005L/execute
+[11-06-2024 17:41:17] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:43:25] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 17:43:25] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:43:25] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHBEQ4DV82509J1476230X
+[11-06-2024 17:43:26] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:43:26] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHBEQ4DV82509J1476230X/execute
+[11-06-2024 17:43:28] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:44:26] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 17:44:27] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:44:27] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHBUQ4WL82584S8492893F
+[11-06-2024 17:44:27] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 17:44:27] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHBUQ4WL82584S8492893F/execute
+[11-06-2024 17:44:29] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:35:30] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 18:35:31] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:35:31] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHZRA97A23079DR8600026
+[11-06-2024 18:35:32] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:35:32] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHZRA97A23079DR8600026/execute
+[11-06-2024 18:35:33] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:36:20] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 18:36:21] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:36:21] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHZ7I5Y5836093S5317612
+[11-06-2024 18:36:22] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:36:22] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUHZ7I5Y5836093S5317612/execute
+[11-06-2024 18:36:23] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:37:42] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 18:37:42] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:37:42] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUH2UI6JB03805JS217311U
+[11-06-2024 18:37:43] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:37:43] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUH2UI6JB03805JS217311U/execute
+[11-06-2024 18:37:45] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:40:41] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 18:40:42] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:40:42] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUH4BA01T33354SE7957749
+[11-06-2024 18:40:42] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:40:42] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUH4BA01T33354SE7957749/execute
+[11-06-2024 18:40:44] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:56:51] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 18:56:51] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:56:51] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUIDQY18V96682SJ273201B
+[11-06-2024 18:56:52] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 18:56:52] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUIDQY18V96682SJ273201B/execute
+[11-06-2024 18:56:54] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 19:53:26] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 19:53:27] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 19:53:27] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUI6AY8U5007537D942590A
+[11-06-2024 19:53:28] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 19:53:28] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUI6AY8U5007537D942590A/execute
+[11-06-2024 19:53:31] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 19:55:26] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[11-06-2024 19:55:27] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 19:55:27] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUI67Q02971167GG566853B
+[11-06-2024 19:55:28] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[11-06-2024 19:55:28] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZUI67Q02971167GG566853B/execute
+[11-06-2024 19:55:30] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 00:33:18] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[14-06-2024 00:33:19] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 00:33:19] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVXF3Q7XN06045EK274720K
+[14-06-2024 00:33:20] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 00:33:20] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVXF3Q7XN06045EK274720K/execute
+[14-06-2024 00:33:22] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 00:39:20] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[14-06-2024 00:39:21] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 00:39:21] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVXKEQ10G70985JD705864N
+[14-06-2024 00:39:22] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 00:39:22] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVXKEQ10G70985JD705864N/execute
+[14-06-2024 00:39:23] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 01:06:11] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[14-06-2024 01:06:12] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 01:06:12] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVXWSI9SR64690X6613642T
+[14-06-2024 01:06:13] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 01:06:13] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVXWSI9SR64690X6613642T/execute
+[14-06-2024 01:06:14] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 01:09:47] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[14-06-2024 01:09:48] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 01:09:48] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVXYNI60X66479VY8621907
+[14-06-2024 01:09:49] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 01:09:49] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVXYNI60X66479VY8621907/execute
+[14-06-2024 01:09:50] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 02:43:29] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[14-06-2024 02:43:29] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 02:43:29] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVZEFY21E37450R6715770C
+[14-06-2024 02:43:30] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 02:43:30] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVZEFY21E37450R6715770C/execute
+[14-06-2024 02:43:32] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 02:48:13] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[14-06-2024 02:48:14] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 02:48:14] PayPal\Core\PayPalHttpConnection : INFO: GET https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVZGRY1ES573768R4480329
+[14-06-2024 02:48:15] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200
+[14-06-2024 02:48:15] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/payments/payment/PAYID-MZVZGRY1ES573768R4480329/execute
+[14-06-2024 02:48:16] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 200

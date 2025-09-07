@@ -1,0 +1,85 @@
+.user-info-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 60%;
+    margin: 1% auto 0;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.user-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.user-info-item {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    padding: 10px;
+    align-items: center;
+}
+.label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+.value {
+    color: #555;
+}
+.reserva-info-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 60%;
+    margin: 0 auto;
+    text-align: center;
+}
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.reserva-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.hotel {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+}
+.hotel-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.hotel-details {
+    text-align: left;
+}
+.hotel-details h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.hotel-details p {
+    margin: 5px 0;
+}
+.price-container {
+    margin-top: 10px;
+}
+.price {
+    font-size: 22px;
+    color: #e67e22;
+}
+.titulo {
+    text-align: center;
+}

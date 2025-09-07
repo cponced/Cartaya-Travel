@@ -1,0 +1,76 @@
+#suggestions-list {
+    position: absolute;
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+    background-color: white;
+    z-index: 1000;
+}
+
+.suggestion-item {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.suggestion-item:hover {
+    background-color: #f0f0f0;
+}
+
+.bg-black-transparent {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.custom-tab-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1%;
+}
+
+.custom-tab-button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: white;
+    color: black;
+    border: none;
+    border-top: 2px solid #FF5722;
+    border-right: 2px solid #FF5722;
+    border-left: 2px solid #FF5722;
+    border-radius: 5px 5px 0 0;
+    margin-right: 5px;
+    transition: background-color 0.3s;
+    margin-bottom: 5px;
+}
+
+.custom-tab-button:hover {
+    color: #FF5722;
+}
+
+.custom-tab-button.active {
+    color: #FF5722;
+    cursor: default;
+}
+
+.custom-tab-content {
+    display: none;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.custom-tab-content.active {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .desktop-tabs {
+        display: none;
+    }
+}
+
+@media (min-width: 769px) {
+    .mobile-tabs {
+        display: none;
+    }
+}

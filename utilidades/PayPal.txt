@@ -1,0 +1,8 @@
+email: sb-aoj0c31106014@personal.example.com
+pass: QYL|61?p
+
+email: sb-ilhus30959038@business.example.com
+pass: DqyXk*0F
+
+email:sb-2hefh30967305@personal.example.com
+pass: ItR/1-sp

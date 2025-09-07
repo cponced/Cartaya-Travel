@@ -1,0 +1,3 @@
+sendmail: C:\xampp\sendmail
+
+php : C:\xampp\php
